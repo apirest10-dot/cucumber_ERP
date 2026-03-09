@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="69.041" tests="5" skipped="0" failures="1" errors="0" timestamp="2026-03-07T07:15:06.263171900Z">
+<testcase classname="" name="validate customer Module - #1.1" time="6.122">
+<failure type="org.openqa.selenium.ElementNotInteractableException" message="element not interactable
+  (Session info: chrome=146.0.7680.66)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [70996d5424018f490a5780339ef9250e, clearElement {id=f.32E0FB566D7F335CE91A1FA20021AB1E.d.34EF84D6D230535A72AE48EE355F0762.e.231}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.66, chrome: {chromedriverVersion: 146.0.7680.66 (8074df26380b..., userDataDir: C:\Users\Qedge\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57678}, goog:processID: 14296, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57678/devtoo..., se:cdpVersion: 146.0.7680.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (70996d5424018f490a5780339ef9250e)] -&gt; xpath: //input[@id='psearch']]
+Session ID: 70996d5424018f490a5780339ef9250e">
+<![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=146.0.7680.66)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [70996d5424018f490a5780339ef9250e, clearElement {id=f.32E0FB566D7F335CE91A1FA20021AB1E.d.34EF84D6D230535A72AE48EE355F0762.e.231}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.66, chrome: {chromedriverVersion: 146.0.7680.66 (8074df26380b..., userDataDir: C:\Users\Qedge\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57678}, goog:processID: 14296, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57678/devtoo..., se:cdpVersion: 146.0.7680.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (70996d5424018f490a5780339ef9250e)] -> xpath: //input[@id='psearch']]
+Session ID: 70996d5424018f490a5780339ef9250e
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.clear(RemoteWebElement.java:129)
+	at commonFunctions.FunctionLibrary.customerTable(FunctionLibrary.java:150)
+	at stepDefination.ERPStepDefinations.verify_customer_number(ERPStepDefinations.java:116)
+	at ✽.Verify customer number(file:///D:/Live_ProjectMrng1/ERP_Cucumber/FeatureFiles/ERP.feature:73)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Launch Browser........................................................passed
+And launch url in a browser.................................................passed
+When Wait for username with "name" and "username"...........................passed
+And Enter username with "name" and "username" and "admin"...................passed
+And Enter password with "id" and "password" and "master"....................passed
+And click login with "name" and "btnsubmit".................................passed
+And Wait for logout link with "xpath" and "(//a[text()=' Logout'])[2]"......passed
+And Verify page title with "Dashboard « Stock Accounting"...................passed
+And Wait for customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Click customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Wait for Add Icon with "xpath" and "(//span[@data-caption='Add'])[1]"...passed
+And Click Add icon with "xpath" and "(//span[@data-caption='Add'])[1]"......passed
+And Wait for cutomer Number with "name" and "x_Customer_Number".............passed
+And Captrure customer number with "name" and "x_Customer_Number"............passed
+When Enter in "firstakhi561" with "id" and "x_Customer_Name"................passed
+When Enter in "kkpalli" with "xpath" and "//*[@id='x_Address']".............passed
+When Enter in "Ameerpet1" with "xpath" and "//*[@id='x_City']"..............passed
+When Enter in "India" with "xpath" and "//*[@id='x_Country']"...............passed
+When Enter in "Qedge1" with "xpath" and "//*[@id='x_Contact_Person']".......passed
+When Enter in "765432123" with "xpath" and "//*[@id='x_Phone_Number']"......passed
+When Enter in "test@gmail.com" with "xpath" and "//*[@id='x__Email']".......passed
+When Enter in "987654321" with "xpath" and "//*[@id='x_Mobile_Number']".....passed
+When Enter in "iam new customer1" with "xpath" and "//*[@id='x_Notes']".....passed
+When Click Add button with "id" and "btnAction".............................passed
+When Wait for confirm ok with "xpath" and "//button[normalize-space()='OK!']".passed
+When click confirm ok button with "xpath" and "//button[normalize-space()='OK!']".passed
+When Wait for alert ok with "xpath" and "(//button[contains(text(),'OK')])[6]".passed
+When ClickAlert ok with "xpath" and "(//button[contains(text(),'OK')])[6]"..passed
+Then Verify customer number.................................................failed
+When Close app browser......................................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="" name="validate customer Module - #1.2" time="15.735">
+<system-out><![CDATA[
+Given Launch Browser........................................................passed
+And launch url in a browser.................................................passed
+When Wait for username with "name" and "username"...........................passed
+And Enter username with "name" and "username" and "admin"...................passed
+And Enter password with "id" and "password" and "master"....................passed
+And click login with "name" and "btnsubmit".................................passed
+And Wait for logout link with "xpath" and "(//a[text()=' Logout'])[2]"......passed
+And Verify page title with "Dashboard « Stock Accounting"...................passed
+And Wait for customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Click customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Wait for Add Icon with "xpath" and "(//span[@data-caption='Add'])[1]"...passed
+And Click Add icon with "xpath" and "(//span[@data-caption='Add'])[1]"......passed
+And Wait for cutomer Number with "name" and "x_Customer_Number".............passed
+And Captrure customer number with "name" and "x_Customer_Number"............passed
+When Enter in "firstakhi245" with "id" and "x_Customer_Name"................passed
+When Enter in "kkpalli3" with "xpath" and "//*[@id='x_Address']"............passed
+When Enter in "Ameerpet41" with "xpath" and "//*[@id='x_City']".............passed
+When Enter in "India" with "xpath" and "//*[@id='x_Country']"...............passed
+When Enter in "Qedge1" with "xpath" and "//*[@id='x_Contact_Person']".......passed
+When Enter in "765432123" with "xpath" and "//*[@id='x_Phone_Number']"......passed
+When Enter in "test@gmail.com" with "xpath" and "//*[@id='x__Email']".......passed
+When Enter in "987654321" with "xpath" and "//*[@id='x_Mobile_Number']".....passed
+When Enter in "iam new customer21" with "xpath" and "//*[@id='x_Notes']"....passed
+When Click Add button with "id" and "btnAction".............................passed
+When Wait for confirm ok with "xpath" and "//button[normalize-space()='OK!']".passed
+When click confirm ok button with "xpath" and "//button[normalize-space()='OK!']".passed
+When Wait for alert ok with "xpath" and "(//button[contains(text(),'OK')])[6]".passed
+When ClickAlert ok with "xpath" and "(//button[contains(text(),'OK')])[6]"..passed
+Then Verify customer number.................................................passed
+When Close app browser......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="validate customer Module - #1.3" time="15.209">
+<system-out><![CDATA[
+Given Launch Browser........................................................passed
+And launch url in a browser.................................................passed
+When Wait for username with "name" and "username"...........................passed
+And Enter username with "name" and "username" and "admin"...................passed
+And Enter password with "id" and "password" and "master"....................passed
+And click login with "name" and "btnsubmit".................................passed
+And Wait for logout link with "xpath" and "(//a[text()=' Logout'])[2]"......passed
+And Verify page title with "Dashboard « Stock Accounting"...................passed
+And Wait for customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Click customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Wait for Add Icon with "xpath" and "(//span[@data-caption='Add'])[1]"...passed
+And Click Add icon with "xpath" and "(//span[@data-caption='Add'])[1]"......passed
+And Wait for cutomer Number with "name" and "x_Customer_Number".............passed
+And Captrure customer number with "name" and "x_Customer_Number"............passed
+When Enter in "firstakhi54561" with "id" and "x_Customer_Name"..............passed
+When Enter in "kkpalli" with "xpath" and "//*[@id='x_Address']".............passed
+When Enter in "Ameerpet31" with "xpath" and "//*[@id='x_City']".............passed
+When Enter in "India" with "xpath" and "//*[@id='x_Country']"...............passed
+When Enter in "Qedge1" with "xpath" and "//*[@id='x_Contact_Person']".......passed
+When Enter in "765432123" with "xpath" and "//*[@id='x_Phone_Number']"......passed
+When Enter in "test@gmail.com" with "xpath" and "//*[@id='x__Email']".......passed
+When Enter in "987654321" with "xpath" and "//*[@id='x_Mobile_Number']".....passed
+When Enter in "iam new customer21" with "xpath" and "//*[@id='x_Notes']"....passed
+When Click Add button with "id" and "btnAction".............................passed
+When Wait for confirm ok with "xpath" and "//button[normalize-space()='OK!']".passed
+When click confirm ok button with "xpath" and "//button[normalize-space()='OK!']".passed
+When Wait for alert ok with "xpath" and "(//button[contains(text(),'OK')])[6]".passed
+When ClickAlert ok with "xpath" and "(//button[contains(text(),'OK')])[6]"..passed
+Then Verify customer number.................................................passed
+When Close app browser......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="validate customer Module - #1.4" time="16.089">
+<system-out><![CDATA[
+Given Launch Browser........................................................passed
+And launch url in a browser.................................................passed
+When Wait for username with "name" and "username"...........................passed
+And Enter username with "name" and "username" and "admin"...................passed
+And Enter password with "id" and "password" and "master"....................passed
+And click login with "name" and "btnsubmit".................................passed
+And Wait for logout link with "xpath" and "(//a[text()=' Logout'])[2]"......passed
+And Verify page title with "Dashboard « Stock Accounting"...................passed
+And Wait for customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Click customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Wait for Add Icon with "xpath" and "(//span[@data-caption='Add'])[1]"...passed
+And Click Add icon with "xpath" and "(//span[@data-caption='Add'])[1]"......passed
+And Wait for cutomer Number with "name" and "x_Customer_Number".............passed
+And Captrure customer number with "name" and "x_Customer_Number"............passed
+When Enter in "firstakhi2123" with "id" and "x_Customer_Name"...............passed
+When Enter in "kkpalli3" with "xpath" and "//*[@id='x_Address']"............passed
+When Enter in "Ameerpet1" with "xpath" and "//*[@id='x_City']"..............passed
+When Enter in "India" with "xpath" and "//*[@id='x_Country']"...............passed
+When Enter in "Qedge1" with "xpath" and "//*[@id='x_Contact_Person']".......passed
+When Enter in "765432123" with "xpath" and "//*[@id='x_Phone_Number']"......passed
+When Enter in "test@gmail.com" with "xpath" and "//*[@id='x__Email']".......passed
+When Enter in "987654321" with "xpath" and "//*[@id='x_Mobile_Number']".....passed
+When Enter in "iam new customer21" with "xpath" and "//*[@id='x_Notes']"....passed
+When Click Add button with "id" and "btnAction".............................passed
+When Wait for confirm ok with "xpath" and "//button[normalize-space()='OK!']".passed
+When click confirm ok button with "xpath" and "//button[normalize-space()='OK!']".passed
+When Wait for alert ok with "xpath" and "(//button[contains(text(),'OK')])[6]".passed
+When ClickAlert ok with "xpath" and "(//button[contains(text(),'OK')])[6]"..passed
+Then Verify customer number.................................................passed
+When Close app browser......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="validate customer Module - #1.5" time="15.604">
+<system-out><![CDATA[
+Given Launch Browser........................................................passed
+And launch url in a browser.................................................passed
+When Wait for username with "name" and "username"...........................passed
+And Enter username with "name" and "username" and "admin"...................passed
+And Enter password with "id" and "password" and "master"....................passed
+And click login with "name" and "btnsubmit".................................passed
+And Wait for logout link with "xpath" and "(//a[text()=' Logout'])[2]"......passed
+And Verify page title with "Dashboard « Stock Accounting"...................passed
+And Wait for customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Click customers link with "xpath" and "(//a[contains(text(),'Customers')])[2]".passed
+And Wait for Add Icon with "xpath" and "(//span[@data-caption='Add'])[1]"...passed
+And Click Add icon with "xpath" and "(//span[@data-caption='Add'])[1]"......passed
+And Wait for cutomer Number with "name" and "x_Customer_Number".............passed
+And Captrure customer number with "name" and "x_Customer_Number"............passed
+When Enter in "firstakhi1452" with "id" and "x_Customer_Name"...............passed
+When Enter in "kkpalli7" with "xpath" and "//*[@id='x_Address']"............passed
+When Enter in "Ameerpet1" with "xpath" and "//*[@id='x_City']"..............passed
+When Enter in "India" with "xpath" and "//*[@id='x_Country']"...............passed
+When Enter in "Qedge1" with "xpath" and "//*[@id='x_Contact_Person']".......passed
+When Enter in "765432123" with "xpath" and "//*[@id='x_Phone_Number']"......passed
+When Enter in "test@gmail.com" with "xpath" and "//*[@id='x__Email']".......passed
+When Enter in "987654321" with "xpath" and "//*[@id='x_Mobile_Number']".....passed
+When Enter in "iam new customer41" with "xpath" and "//*[@id='x_Notes']"....passed
+When Click Add button with "id" and "btnAction".............................passed
+When Wait for confirm ok with "xpath" and "//button[normalize-space()='OK!']".passed
+When click confirm ok button with "xpath" and "//button[normalize-space()='OK!']".passed
+When Wait for alert ok with "xpath" and "(//button[contains(text(),'OK')])[6]".passed
+When ClickAlert ok with "xpath" and "(//button[contains(text(),'OK')])[6]"..passed
+Then Verify customer number.................................................passed
+When Close app browser......................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

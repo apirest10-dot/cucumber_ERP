@@ -7,7 +7,7 @@ import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 @RunWith(Cucumber.class)
 @CucumberOptions(dryRun = false,
-features = {"FeatureFiles"},glue = {"stepDefination"},tags="@customers" ,plugin = {"pretty","html:target/report/cucumber.html",
+features = {"FeatureFiles"},glue = {"stepDefination"},tags="@customers,@suppliers" ,plugin = {"pretty","html:target/report/cucumber.html",
 		"junit:target/report/cucumber.xml",
 		"json:target/report/cucumber.json"})
 
